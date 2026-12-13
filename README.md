@@ -41,7 +41,7 @@
 </tr>
 <tr>
 <td><b>🧑‍🏫 Teaching</b></td>
-<td>TA CS101 @ IIT Bombay · 3 semesters · 40+ students mentored</td>
+<td>TA CS101 @ IIT Bombay · 4 semesters · 40+ students mentored</td>
 </tr>
 <tr>
 <td><b>🏠 Homelab</b></td>
