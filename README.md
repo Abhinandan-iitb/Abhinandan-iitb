@@ -10,7 +10,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=M.Tech+CS+%40+IIT+Bombay+%7C+%F0%9F%8E%93;GATE+CSE+2023+%E2%80%94+All+India+Rank+76+%F0%9F%94%A5;Built+GATE+2026+Predictor+used+by+17%2C000%2B+students+%F0%9F%9A%80;Railway+Safety+Framework+%7C+1300%2B+Train+Movements+%F0%9F%9A%86;Agentic+AI+%7C+RAG+%7C+Distributed+Systems+%7C+Blockchain;Homelab+Nerd+%7C+Docker+%7C+Raspberry+Pi+%7C+LLM+Tinkerer" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=M.Tech+CS+%40+IIT+Bombay+%7C+%F0%9F%8E%93;GATE+CSE+2023+%E2%80%94+All+India+Rank+76+%F0%9F%94%A5;Built+GATE+2026+Predictor+used+by+17%2C000%2B+students+%F0%9F%9A%80;Railway+Safety+Framework+%7C+1300%2B+Train+Movements+%F0%9F%9A%86;Agentic+AI+%7C+RAG+%7C+Distributed+Systems+%7C+Blockchain;" alt="Typing SVG"/>
 
 </div>
 
